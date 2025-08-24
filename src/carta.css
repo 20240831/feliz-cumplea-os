@@ -1,0 +1,329 @@
+/* ===== ESTILOS FINALES - FOTO GRANDE, TEXTO COMPACTO, FONDO NEGRO ===== */
+.carta-page {
+  min-height: 100vh;
+  background: #000000 !important; /* Fondo negro sólido */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar completo */
+.carta-page .navbar {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  background-color: #ac1f41;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.carta-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px 40px;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0;
+  background: #000000; /* Fondo negro */
+}
+
+/* Contenedor más compacto y cuadrado */
+.carta-container {
+  display: flex;
+  max-width: min(1100px, 90vw); /* Más compacto */
+  width: 100%;
+  height: auto;
+  min-height: 450px;
+  gap: min(35px, 3vw);
+  align-items: center;
+  background: rgba(20, 20, 20, 0.95); /* Fondo oscuro casi negro */
+  padding: min(30px, 2.5vw);
+  border-radius: 20px;
+  border: 2px solid #ac1f41;
+  box-shadow: 0 10px 35px rgba(172, 31, 65, 0.3);
+  box-sizing: border-box;
+}
+
+/* Imagen más grande */
+.carta-imagen {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%; /* Más espacio para la imagen */
+  max-width: 350px;
+}
+
+.felicidades-image {
+  width: 100%;
+  max-width: 280px; /* Imagen más grande */
+  height: auto;
+  border-radius: 15px;
+  border: 3px solid #ac1f41;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.9);
+  object-fit: cover;
+  aspect-ratio: 3/4;
+}
+
+/* Texto más compacto y menos alargado */
+.carta-texto {
+  flex: 1;
+  color: white;
+  min-width: 0;
+  padding: 15px;
+  text-align: center;
+}
+
+.carta-texto h2 {
+  font-size: clamp(1.6rem, 3.2vw, 2rem);
+  color: #ac1f41;
+  margin-bottom: clamp(10px, 1.2vw, 15px);
+  font-family: 'Permanent Marker', cursive;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.carta-texto h3 {
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  color: #ffffff;
+  margin: clamp(8px, 1vw, 12px) 0 clamp(12px, 1.5vw, 18px) 0;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.2;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.6);
+  font-weight: bold;
+}
+
+.carta-texto p {
+  font-size: clamp(0.9rem, 1.6vw, 1.05rem);
+  line-height: 1.6; /* Menos alargado */
+  text-align: justify;
+  margin: 0;
+  hyphens: auto;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+  max-width: 100%;
+}
+
+/* Separador más discreto */
+.carta-separator {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ac1f41, transparent);
+  margin: 15px auto;
+  width: 70%;
+}
+
+/* Responsive para diseño compacto */
+@media (max-width: 1024px) {
+  .carta-container {
+    max-width: 92vw;
+    min-height: 400px;
+    gap: 25px;
+  }
+  
+  .carta-imagen {
+    width: 38%;
+    max-width: 300px;
+  }
+  
+  .felicidades-image {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 868px) {
+  .carta-container {
+    flex-direction: row; /* Mantener lado a lado más tiempo */
+    min-height: 380px;
+    gap: 20px;
+    padding: 25px;
+  }
+  
+  .carta-imagen {
+    width: 35%;
+    max-width: 250px;
+  }
+  
+  .felicidades-image {
+    max-width: 200px;
+  }
+  
+  .carta-texto {
+    padding: 10px;
+  }
+  
+  .carta-texto h2 {
+    font-size: 1.4rem;
+  }
+  
+  .carta-texto h3 {
+    font-size: 1.3rem;
+  }
+  
+  .carta-texto p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 768px) {
+  .carta-container {
+    flex-direction: column;
+    min-height: auto;
+    gap: 20px;
+    padding: 25px 20px;
+  }
+  
+  .carta-imagen {
+    width: 100%;
+    max-width: none;
+  }
+  
+  .felicidades-image {
+    max-width: 180px;
+    aspect-ratio: 1/1;
+  }
+  
+  .carta-texto {
+    padding: 10px 5px;
+  }
+}
+
+@media (max-width: 668px) {
+  .carta-page .navbar {
+    padding: 15px 20px;
+  }
+  
+  .carta-content {
+    padding: 20px 15px 30px;
+  }
+  
+  .carta-container {
+    padding: 20px;
+    max-width: 95vw;
+    border-radius: 18px;
+  }
+  
+  .felicidades-image {
+    max-width: 160px;
+    border-radius: 12px;
+  }
+  
+  .carta-texto h2 {
+    font-size: 1.3rem;
+  }
+  
+  .carta-texto h3 {
+    font-size: 1.2rem;
+  }
+  
+  .carta-texto p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .carta-page .navbar {
+    padding: 12px 15px;
+  }
+  
+  .carta-content {
+    padding: 15px 10px 25px;
+  }
+  
+  .carta-container {
+    padding: 18px 15px;
+    gap: 15px;
+    border-radius: 15px;
+  }
+  
+  .felicidades-image {
+    max-width: 140px;
+    border-radius: 10px;
+    border-width: 2px;
+  }
+  
+  .carta-texto {
+    padding: 8px 3px;
+  }
+  
+  .carta-texto h2 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+  }
+  
+  .carta-texto h3 {
+    font-size: 1.1rem;
+    margin: 6px 0 12px 0;
+  }
+  
+  .carta-texto p {
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+  
+  .carta-separator {
+    margin: 12px auto;
+    width: 60%;
+  }
+}
+
+/* Ajustes específicos para zoom al 80% */
+@media (max-width: 2000px) {
+  .carta-container {
+    transform: scale(0.95);
+    transform-origin: center top;
+  }
+}
+
+/* Animaciones */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: translateY(-30px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(0.95);
+  }
+}
+
+.carta-container {
+  animation: fadeInScale 0.7s ease-out forwards;
+}
+
+.carta-imagen {
+  transition: all 0.3s ease;
+}
+
+.carta-imagen:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+/* Mejora de rendimiento y contraste */
+.carta-container {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.carta-texto h2,
+.carta-texto h3 {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Fondo negro en todos los estados */
+.carta-page,
+.carta-content,
+body {
+  background: #000000 !important;
+}

@@ -1,0 +1,145 @@
+/* Navbar.css - Estilos exclusivos para el componente Navbar */
+
+/* Importar fuente Permanent Marker */
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+.navbar {
+  width: 100%;
+  background-color: #ac1f41;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  box-sizing: border-box;
+}
+
+.navbar .nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.navbar .text-btn {
+  padding: 12px 25px;
+  font-size: 24px;
+  color: black;
+  text-decoration: none;
+  text-transform: lowercase;
+  background-color: transparent;
+  border: none;
+  font-family: 'Permanent Marker', cursive;
+  letter-spacing: 0.5px;
+}
+
+.navbar .text-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* Espaciador para mantener la alineación cuando no hay botón play */
+.navbar .nav-spacer {
+  width: 100px; /* Mismo ancho que tendría el botón play */
+}
+
+.navbar .title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  margin: 0 30px;
+}
+
+.navbar .title-img {
+  height: 90px;
+  width: auto;
+  max-width: 100%;
+  filter: none;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+  
+  .navbar .text-btn {
+    padding: 10px 20px;
+    font-size: 20px;
+  }
+  
+  .navbar .nav-spacer {
+    width: 80px;
+  }
+  
+  .navbar .title-img {
+    height: 70px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+  
+  .navbar .text-btn {
+    padding: 8px 16px;
+    font-size: 18px;
+  }
+  
+  .navbar .nav-spacer {
+    width: 70px;
+  }
+  
+  .navbar .title-img {
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  
+  .navbar .title-container {
+    margin: 5px 0;
+    order: -1;
+  }
+  
+  .navbar .title-img {
+    height: 50px;
+  }
+  
+  .navbar .text-btn {
+    font-size: 16px;
+  }
+  
+  .navbar .nav-spacer {
+    display: none; /* Ocultar espaciador en móviles */
+  }
+}
+
+/* Añadir estas reglas al Navbar.css existente */
+
+.navbar .text-btn {
+  /* ... estilos existentes ... */
+  outline: none !important;
+  border: none !important;
+}
+
+.navbar .title-img {
+  /* ... estilos existentes ... */
+  outline: none !important;
+  border: none !important;
+}
+
+/* Eliminar cualquier borde o contorno de los botones */
+.navbar *:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}

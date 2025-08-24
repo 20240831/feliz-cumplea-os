@@ -1,0 +1,99 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  margin: 0;
+  background-color: #0f0f0f;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Eliminar contornos blancos de todos los elementos */
+* {
+  outline: none !important;
+}
+
+button:focus,
+a:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Asegurar que las imágenes no tengan bordes */
+img {
+  border: none;
+  outline: none;
+}
+
+/* Contenedor principal para página de inicio */
+.main-content {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.main-image {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Responsive general */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 70px 0 0 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 60px 0 0 0;
+  }
+}
+
+/* Asegurar que el carrusel esté encima de la imagen de fondo */
+.main-content {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.main-image {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
